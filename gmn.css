@@ -1,0 +1,105 @@
+/* Reset de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f4f4f4;
+}
+
+/* Header */
+header {
+    background-color: #004d00; /* Vert foncé ENSIBS */
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 3rem;
+    letter-spacing: 2px;
+}
+
+/* Conteneur principal (Nav + Article) */
+.main-container {
+    display: flex;
+    flex: 1; /* Prend l'espace disponible */
+}
+
+/* Navigation latérale */
+nav {
+    width: 250px;
+    background-color: #f4f4f4;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.btn {
+    background-color: #004d00;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    text-align: center;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #007300;
+}
+
+/* Article (Contenu principal) */
+article {
+    flex: 1;
+    background-color: white;
+    padding: 40px;
+    line-height: 1.6;
+}
+
+article h2 {
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+article p {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Footer */
+footer {
+    background-color: #004d00;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive pour mobiles */
+@media (max-width: 768px) {
+    .main-container {
+        flex-direction: column;
+    }
+    nav {
+        width: 100%;
+    }
+}

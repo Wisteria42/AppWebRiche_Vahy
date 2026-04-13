@@ -1,0 +1,331 @@
+body, html {
+    height: 100%;
+    font-family: Arial;
+    display: flex;
+    flex-direction: column;
+}
+
+a{
+    color: green;
+    font-size: 18px;
+}
+
+span{
+    color: green;
+}
+.main {
+    display: flex; 
+    width: 90%;
+    margin: 20px auto;
+    gap: 30px;
+}
+
+.content {
+    flex: 3; 
+}
+
+.sectionsleft {
+    flex: 1; 
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+.sectionleft, .section2lef, .section3left {
+    background-color: #f2f2f2;
+    padding: 15px;
+    border-radius: 2px;
+}
+
+
+.button-style {
+    background-color: green;
+    color: white !important;
+    padding: 8px 15px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    border-radius: 2px;
+}
+
+
+.button-style-full {
+    background-color: green;
+    color: white !important;
+    padding: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    display: block;
+    text-align: center;
+    margin-bottom: 8px;
+    border-radius: 2px;
+}
+
+.button-style-full:hover, .button-style:hover {
+    background-color: #006400;
+}
+
+.section4left a {
+    margin-bottom: 15px; 
+}
+
+h2 {
+    margin-top: 40px;    /* Espace au-dessus du titre */
+    margin-bottom: 20px; /* Espace sous le titre */
+}
+
+h3 {
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+p, h3{
+    color: dimgray;
+    font-size: 18px;
+}
+
+.containerleftright{
+    display: flex;
+    justify-content: space-between;
+    width: 70%;
+    margin: 5px auto;
+}
+
+.left, .right {
+    width: 60%;
+    padding: 5px;
+}
+
+.button-container{
+    width: 70%;
+    margin: 5px auto;
+}
+.container_information{
+    width: 80%;
+    margin: 2px auto;
+    padding: 30px;
+}
+table, th, td {
+    border: 1PX solid black;
+    border-collapse: collapse;
+}
+th{
+    text-align: left;
+}
+.caption{
+    caption-side: top;
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    text-align: center;
+    color: green;
+}
+#myfooter{
+    background-color: lightblue;
+    color: black;
+    padding: 40px;
+    text-align: center;
+}
+#myfooterJS{
+    font-size: 36px;
+    text-align: center;
+    margin-top: 50px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+#myfooterJS:hover {
+    color: green;
+}
+#button-myfooter{
+    display: block;
+    margin: 20px auto;
+    cursor: pointer;
+    background-color: lightgray;
+    color: black;
+    border: 5px solid black;
+    padding: 15px 40px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}
+#button-myfooter:hover{
+    background-color: green;
+}
+body.ubs-page{
+    background-color: rgb(4, 4, 72);
+    color: beige;
+    font-family: Arial;
+}
+.top-UBS{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background-color: beige;
+}
+.photo-section{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+.photo-container{
+    width: 300px;
+    height: 220px;
+}
+        
+body.UBS-page {
+  background-color: #001f3f; 
+  margin: 0;
+  padding: 0;
+  color: white; 
+  font-family: Arial;
+}
+.top-UBS {
+  display: flex;
+  align-items: center;         
+  padding: 20px ;
+  background-color: white;  
+}
+.photo-section {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+.photo-container {
+    width: 300px;
+    height: 220px;
+}
+.photo-container img {
+    width: 100%;
+    height: 100%;
+}
+.photo-container .titre {
+    background: black; 
+    color: white;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.description-section {
+    margin-top: 30px;
+    padding: 20px;
+    text-align: center;
+    font-size: 18px;
+    background-color: white;
+    border-radius: 10px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    color: navy; 
+}
+/* Reset de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f4f4f4;
+}
+
+/* Header */
+header {
+    background-color: #004d00; /* Vert foncé ENSIBS */
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 3rem;
+    letter-spacing: 2px;
+}
+
+
+.main-container {
+    display: flex;
+    flex: 1; /* Prend l'espace disponible */
+}
+
+nav {
+    width: 250px;
+    background-color:beige;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.btn {
+    background-color: #004d00;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    text-align: center;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #007300;
+}
+
+article {
+    flex: 1;
+    background-color: white;
+    padding: 40px;
+    line-height: 1.6;
+}
+
+article h2 {
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+article p {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+
+footer {
+    background-color: #004d00;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive pour mobiles */
+@media (max-width: 768px) {
+    .main-container {
+        flex-direction: column;
+    }
+    nav {
+        width: 100%;
+    }
+}
+/* Cérémonie*/
